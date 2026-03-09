@@ -1,0 +1,8 @@
+buat Running di VSC : python -m streamlit run Latihan.py
+python pipeline.py
+
+https://github.com/Luche/model-deployment-course/tree/main/session04_iris_pipeline
+https://github.com/alexanderkhoe/webganes
+
+
+
